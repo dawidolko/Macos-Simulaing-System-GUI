@@ -8,6 +8,7 @@ import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { dracula, prism } from "react-syntax-highlighter/dist/esm/styles/prism";
 import bear from "~/configs/bear";
 import type { BearMdData } from "~/types";
+import SupportLinks from "~/components/SupportLinks";
 
 interface ContentProps {
   contentID: string;
@@ -184,6 +185,7 @@ const Content = ({ contentID, contentURL }: ContentProps) => {
       >
         {storeMd[contentID]}
       </ReactMarkdown>
+      {contentID === "about-me" && <SupportLinks />}
     </div>
   );
 };

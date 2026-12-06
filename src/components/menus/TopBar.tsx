@@ -3,6 +3,7 @@ import { format } from "date-fns";
 import { isFullScreen } from "~/utils";
 import { music } from "~/configs";
 import type { MacActions } from "~/types";
+import NavSupport from "./NavSupport";
 
 interface TopBarItemProps {
   hideOnMobile?: boolean;
@@ -196,6 +197,9 @@ const TopBar = (props: TopBarProps) => {
       )}
 
       <div className="hstack flex-row justify-end space-x-2">
+        <div className="topbar-support">
+          <NavSupport />
+        </div>
         <TopBarItem hideOnMobile={true}>
           <Battery />
         </TopBarItem>

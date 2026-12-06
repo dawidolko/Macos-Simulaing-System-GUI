@@ -28,7 +28,7 @@
     <meta name="twitter:image" content="https://macos.dawidolko.pl/og-image.jpg" />
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "macOS Desktop Simulator", "url": "https://macos.dawidolko.pl/", "description": "A macOS desktop simulated in the browser with React and TypeScript: login screen, dock, draggable windows, menu bar and working demo applications.", "applicationCategory": "BrowserApplication", "operatingSystem": "Any web browser", "author": {"@type": "Person", "name": "Dawid Olko", "jobTitle": "Fullstack / AI Developer", "url": "https://dawidolko.pl"}}</script>
     <link rel="icon" href="/logo/favicon.png" />
-    <link rel="apple-touch-icon" href="/logo/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="preload" as="image" href="/img/ui/avatar.jpg" fetchpriority="high" />
     <style>
@@ -70,6 +70,10 @@
         body .a11yp__panel {
           max-height: calc(100vh - 180px);
         }
+        /* The support button keeps its place above the panel button. */
+        body .supb--lifted {
+          bottom: 164px;
+        }
       }
       @media (prefers-reduced-motion: reduce) {
         *,
@@ -83,6 +87,8 @@
       }
     </style>
     <script src="/a11y/a11y-panel.js" data-accent="#0066cc" defer></script>
+    <script src="/pwa.js" defer></script>
+    <script src="/support/support-button.js" defer></script>
   </head>
   <body>
     <main>
