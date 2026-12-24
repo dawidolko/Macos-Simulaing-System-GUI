@@ -8,7 +8,7 @@
 
 **Based on [playground-macos](https://github.com/Renovamen/playground-macos) by Xiaohan Zou ([Renovamen](https://github.com/Renovamen)), MIT licence.** Not affiliated with Apple; this is an interface imitation for portfolio purposes.
 
-A macOS desktop in the browser: the dock with its magnification, launchpad, draggable windows, and an appearance that follows the system light/dark preference.
+A macOS desktop in the browser: the dock with its magnification, launchpad, draggable windows, and a light and dark appearance.
 
 It is the most heavily typed of these four — TypeScript throughout, Zustand for state, Framer Motion for the animations — and it carries a real application rather than a mock-up: Milkdown, a proper WYSIWYG markdown editor, runs in one of its windows.
 
@@ -28,7 +28,7 @@ It is the most heavily typed of these four — TypeScript throughout, Zustand fo
 - **A dock that magnifies** — the animation macOS is recognised by, driven by Framer Motion rather than CSS transitions.
 - **Launchpad and window management** — open, focus, drag and close, with the state held in Zustand so any component can read it.
 - **A real markdown editor** — Milkdown with the CommonMark and GFM presets, history and a listener plugin, running inside a window.
-- **Appearance follows the system** — light and dark switch with the OS preference rather than only by a toggle.
+- **Light and dark appearance** — a toggle in the Control Center switches it, and the wallpaper changes to its night version.
 - **TypeScript throughout** — the window model, the app registry and the stores are typed, which is what keeps a desktop of many small apps manageable.
 - **Linted and hooked** — ESLint with husky, so the checks run before a commit, not after.
 
