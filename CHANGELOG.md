@@ -5,6 +5,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 ## Unreleased
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+- The dawidolko.pl and TechByte icons show at full size in Launchpad.
 
 ## 2.1 (2026-12-07)
 

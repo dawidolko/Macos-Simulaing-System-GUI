@@ -3,16 +3,17 @@ import type { LaunchpadData } from "~/types";
 /*
  * The launchpad opens my own projects.
  *
- * Icons are loaded from each site's own favicon rather than copied in: they
- * then follow the project when its branding changes, and there is no second
- * copy here to go stale. The two entries without a favicon of their own reuse
- * the neutral icons that ship with the desktop.
+ * Icons are loaded from each site's own icon rather than copied in: they then
+ * follow the project when its branding changes, and there is no second copy
+ * here to go stale. Point at a file of at least 80 px: a 16 px favicon stays
+ * tiny in the grid. The two entries without an icon of their own reuse the
+ * neutral icons that ship with the desktop.
  */
 const launchpadApps: LaunchpadData[] = [
   {
     id: "portfolio",
     title: "dawidolko.pl",
-    img: "https://dawidolko.pl/src/assets/img/favicon.ico",
+    img: "https://dawidolko.pl/icon-192.png",
     link: "https://dawidolko.pl/"
   },
   {
@@ -36,7 +37,7 @@ const launchpadApps: LaunchpadData[] = [
   {
     id: "techbyte",
     title: "TechByte",
-    img: "https://techbyte.dawidolko.pl/favicon.ico",
+    img: "https://techbyte.dawidolko.pl/storage/img/logo/Logo2.webp",
     link: "https://techbyte.dawidolko.pl/"
   },
   {
