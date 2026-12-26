@@ -2,6 +2,8 @@
  * Support entry in the menu bar: a heart that drops the support panel down
  * like the other menu bar extras. The label stays for screen readers only,
  * since menu bar icons carry no text.
+ * @media (max-width: 600px): On narrow screens the panel spans the width under the menu bar instead of
+ * leaving the screen.
  */
 .topbar-support {
   --nsup-fg: #1d1d1f;
@@ -60,7 +62,6 @@
   color: var(--nsup-fg);
 }
 
-/* On narrow screens the panel spans the width under the menu bar instead of leaving the screen. */
 @media (max-width: 600px) {
   .topbar-support .nsup .nsup__panel {
     position: fixed;

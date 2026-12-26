@@ -1,4 +1,10 @@
 <!doctype html>
+<!-- The page of the macOS desktop and the template of its build.
+     .boot-screen: The login screen is painted here, so the first view does not wait for the bundle.
+     @media (max-width: 768px): On narrow screens the dock fills the width, so the panel sits above it.
+     The support button keeps its place above the panel button.
+     The Vite entry point. This file is the build template, not a build output: pointing it at a compiled
+     bundle makes `vite build` stop compiling src/. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -47,7 +53,6 @@
         clip-path: inset(50%);
         white-space: nowrap;
       }
-      /* The login screen is painted here, so the first view does not wait for the bundle. */
       .boot-screen {
         box-sizing: border-box;
         height: 100%;
@@ -62,7 +67,6 @@
         margin: 0 auto 8px;
         border-radius: 50%;
       }
-      /* On narrow screens the dock fills the width, so the panel sits above it. */
       @media (max-width: 768px) {
         body .a11yp {
           bottom: 104px;
@@ -70,7 +74,6 @@
         body .a11yp__panel {
           max-height: calc(100vh - 180px);
         }
-        /* The support button keeps its place above the panel button. */
         body .supb--lifted {
           bottom: 164px;
         }
@@ -101,10 +104,6 @@
       </div>
     </main>
 
-    <!--
-      The Vite entry point. This file is the build template, not a build output: pointing
-      it at a compiled bundle makes `vite build` stop compiling src/.
-    -->
     <script type="module" src="/src/index.tsx"></script>
     <script src="/analytics.js"></script>
   </body>

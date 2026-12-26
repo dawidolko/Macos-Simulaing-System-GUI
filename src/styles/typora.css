@@ -1,3 +1,5 @@
+/* Styles of the Markdown notes in the Typora window. */
+
 .typora .milkdown {
   @apply max-w-4xl my-0 mx-auto p-7.5 pb-25;
 }
@@ -5,8 +7,6 @@
 .typora .milkdown .editor {
   @apply outline-none;
 }
-
-/* headings */
 
 .typora h1,
 .typora h2,
@@ -41,8 +41,6 @@
   @apply text-base text-[#777];
 }
 
-/* basic */
-
 .typora a {
   @apply text-[#4183C4] dark:text-blue-400;
 }
@@ -54,8 +52,6 @@
 .typora table {
   @apply my-3 mx-0;
 }
-
-/* listings */
 
 .typora li > ol,
 .typora li > ul {
@@ -84,8 +80,6 @@
 .typora ol {
   @apply list-decimal;
 }
-
-/* tables */
 
 .typora .tableWrapper {
   @apply overflow-x-auto;
@@ -118,8 +112,6 @@
 .typora table td:last-child {
   @apply mb-0;
 }
-
-/* code */
 
 .typora :not(pre) > code,
 .typora pre {

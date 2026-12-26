@@ -1,3 +1,6 @@
+/* Entry point: the store, the login state and the desktop, mounted in the page.
+   mount: Waiting one frame lets the HTML in the first response paint before the application replaces it. A
+   tab opened in the background has no frames, so it mounts at once. */
 import React from "react";
 import { createRoot } from "react-dom/client";
 
@@ -68,10 +71,6 @@ export default function App() {
 const rootElement = document.getElementById("root") as HTMLElement;
 const root = createRoot(rootElement);
 
-/*
-  Waiting one frame lets the HTML in the first response paint before the application
-  replaces it. A tab opened in the background has no frames, so it mounts at once.
-*/
 const mount = () =>
   root.render(
     <React.StrictMode>

@@ -1,14 +1,9 @@
+/* The launchpad opens my own projects. Icons are loaded from each site's own icon rather than copied in: they
+   then follow the project when its branding changes, and there is no second copy here to go stale. Point at a
+   file of at least 80 px: a 16 px favicon stays tiny in the grid. The two entries without an icon of their
+   own reuse the neutral icons that ship with the desktop. */
 import type { LaunchpadData } from "~/types";
 
-/*
- * The launchpad opens my own projects.
- *
- * Icons are loaded from each site's own icon rather than copied in: they then
- * follow the project when its branding changes, and there is no second copy
- * here to go stale. Point at a file of at least 80 px: a 16 px favicon stays
- * tiny in the grid. The two entries without an icon of their own reuse the
- * neutral icons that ship with the desktop.
- */
 const launchpadApps: LaunchpadData[] = [
   {
     id: "portfolio",
