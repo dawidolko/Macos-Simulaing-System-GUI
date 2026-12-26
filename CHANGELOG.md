@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 2.2 (2026-12-26)
+
+New pictures for shared links and full size icons in Launchpad.
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 - The dawidolko.pl and TechByte icons show at full size in Launchpad.
