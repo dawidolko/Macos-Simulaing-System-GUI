@@ -44,37 +44,37 @@ Welcome to the **macOS Desktop Simulator** wiki! This project recreates the auth
 ## 📚 Documentation
 
 ### Getting Started
-- **[Installation Guide](getting-started/installation)** - Set up your development environment
-- **[Quick Start](getting-started/quick-start)** - Get running in 5 minutes
-- **[Project Structure](getting-started/project-structure)** - Understand the codebase organization
-- **[Configuration](getting-started/configuration)** - Customize the desktop experience
+- **[Installation Guide](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Getting-Started)** - Set up your development environment
+- **[Quick Start](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Getting-Started)** - Get running in 5 minutes
+- **[Project Structure](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Getting-Started)** - Understand the codebase organization
+- **[Configuration](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Getting-Started)** - Customize the desktop experience
 
 ### Development
-- **[Architecture](development/architecture)** - Technical architecture overview
-- **[Components](development/components)** - React components documentation
-- **[State Management](development/state-management)** - Zustand stores explained
-- **[Styling](development/styling)** - UnoCSS and theming system
-- **[Hooks](development/hooks)** - Custom React hooks reference
-- **[Adding Apps](development/adding-apps)** - How to create new desktop applications
+- **[Architecture](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - Technical architecture overview
+- **[Components](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - React components documentation
+- **[State Management](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - Zustand stores explained
+- **[Styling](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - UnoCSS and theming system
+- **[Hooks](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - Custom React hooks reference
+- **[Adding Apps](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Architecture)** - How to create new desktop applications
 
 ### Features
-- **[Window System](features/window-system)** - Draggable and resizable windows
-- **[Dock](features/dock)** - Customizable application dock
-- **[Launchpad](features/launchpad)** - App launcher grid
-- **[Spotlight](features/spotlight)** - Search functionality
-- **[Menu Bar](features/menu-bar)** - Top menu bar and system controls
-- **[Applications](features/applications)** - Built-in apps documentation
+- **[Window System](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - Draggable and resizable windows
+- **[Dock](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - Customizable application dock
+- **[Launchpad](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - App launcher grid
+- **[Spotlight](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - Search functionality
+- **[Menu Bar](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - Top menu bar and system controls
+- **[Applications](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki)** - Built-in apps documentation
 
 ### Deployment
-- **[Build & Deploy](deployment/build-deploy)** - Production build guide
-- **[GitHub Pages](deployment/github-pages)** - Deploy to GitHub Pages
-- **[Custom Domain](deployment/custom-domain)** - Set up your own domain
+- **[Build & Deploy](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Deployment)** - Production build guide
+- **[GitHub Pages](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Deployment)** - Deploy to GitHub Pages
+- **[Custom Domain](https://github.com/dawidolko/Macos-Simulaing-System-GUI/wiki/Deployment)** - Set up your own domain
 
 ### Contributing
-- **[Contribution Guidelines](contributing/guidelines)** - How to contribute
-- **[Code Style](contributing/code-style)** - Coding standards
-- **[Pull Request Process](contributing/pull-requests)** - PR workflow
-- **[Roadmap](contributing/roadmap)** - Future plans and ideas
+- **[Contribution Guidelines](CONTRIBUTING.md)** - How to contribute
+- **[Code Style](CONTRIBUTING.md)** - Coding standards
+- **[Pull Request Process](CONTRIBUTING.md)** - PR workflow
+- **[Roadmap](CONTRIBUTING.md)** - Future plans and ideas
 
 ---
 
@@ -148,16 +148,16 @@ The simulator is highly customizable. You can modify:
 ## 📸 Screenshots
 
 ### Desktop - Light Mode
-![Light Mode Desktop](screenshots/light-mode.png)
+![Light Mode Desktop](public/screenshots/light.png)
 
 ### Desktop - Dark Mode
-![Dark Mode Desktop](screenshots/dark-mode.png)
+![Dark Mode Desktop](public/screenshots/dark.png)
 
-### Launchpad
-![Launchpad View](screenshots/launchpad.png)
+### Current version
+![Desktop with open windows](docs/readme/desktop.webp)
 
-### Applications
-![Multiple Windows](screenshots/apps.png)
+### Phone
+![The desktop on a phone](docs/readme/mobile.webp)
 
 ---
 
@@ -171,7 +171,7 @@ We welcome contributions! Whether it's:
 - 🎨 UI/UX enhancements
 - 🌍 Translations
 
-Please read our **[Contributing Guidelines](contributing/guidelines)** before submitting a pull request.
+Please read our **[Contributing Guidelines](CONTRIBUTING.md)** before submitting a pull request.
 
 ### Development Workflow
 
