@@ -1,3 +1,4 @@
+/* Analytics waits until the page has finished loading, so it never delays the first view. */
 window.dataLayer = window.dataLayer || [];
 function gtag() {
   dataLayer.push(arguments);
@@ -5,7 +6,6 @@ function gtag() {
 gtag("js", new Date());
 gtag("config", "G-DSL4Z03NFE");
 
-/* Analytics waits until the page has finished loading, so it never delays the first view. */
 window.addEventListener("load", function () {
   setTimeout(function () {
     var script = document.createElement("script");
